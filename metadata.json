@@ -1,0 +1,6 @@
+{
+  "name": "KRIS Event Solutions",
+  "description": "Professional event staffing, retail support, roadshows, and on-site management services by KRIS Event Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
